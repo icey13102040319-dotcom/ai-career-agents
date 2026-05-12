@@ -1,0 +1,39 @@
+# AI Career Agents
+# Secrets & personal data — DO NOT commit
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User data — sensitive
+resume/
+projects/
+output/
+*.pdf
+*.docx
+*.jpg
+*.png
+!assets/*.png
+
+# Feishu cache
+.feishu/

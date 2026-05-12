@@ -1,0 +1,9 @@
+[project]
+name = "ai-career-agents"
+version = "1.0.0"
+description = "AI Career Agents: Project Knowledge Base Agent + JD Interview Customization Agent"
+requires-python = ">=3.10"
+
+[project.scripts]
+agent1 = "agent1_kb.main:main"
+agent2 = "agent2_interview.main:main"
